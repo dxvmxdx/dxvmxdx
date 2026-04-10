@@ -8,9 +8,10 @@
 /* Global */
 :root {
   /* App Colors */
-  --color-primary: var(--color-blue);
-  --color-accent: var(--color-orange);
-  --color-text: var(--color-black);
+  --color-primary: var(--color-black);
+  --color-accent: var(--color-blue);
+  --color-accent-variant: var(--color-orange);
+  --color-text: var(--color-white);
 
   /* Colors */
   --color-white: #fdfffc;
@@ -75,7 +76,7 @@ a {
   left: 50%;
   width: 0;
   height: 2px;
-  background-color: var(--color-primary);
+  background-color: var(--color-accent);
   transition: all 0.5s ease-in-out;
 }
 
@@ -85,5 +86,5 @@ a {
 }
 
 .header__menu__item.active {
-  border: 1px solid var(--color-primary);
+  border: 1px solid var(--color-accent);
 }
