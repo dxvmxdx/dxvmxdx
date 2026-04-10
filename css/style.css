@@ -88,3 +88,76 @@ a {
 .header__menu__item.active {
   border: 1px solid var(--color-accent);
 }
+
+/* Intro */
+#intro {
+  padding: 5rem 1rem;
+  padding-top: 7rem;
+  background-color: var(--color-black);
+}
+
+.intro__square {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  width: 400px;
+  height: 400px;
+}
+
+.square__border {
+  position: absolute;
+  border: 1px solid #fff;
+  border-radius: 40% 60% 65% 35% / 40% 45% 55% 60%;
+  width: inherit;
+  height: inherit;
+  animation: circle 4s linear infinite;
+}
+
+.square__border-second {
+  animation-duration: 3s;
+  animation-direction: reverse;
+}
+
+.square__border-third {
+  animation-duration: 10s;
+}
+
+.intro__square__content {
+  z-index: 1;
+  position: absolute;
+  width: 70%;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.intro__title {
+  font-size: 3rem;
+}
+
+.intro__contact {
+  display: inline-block;
+  margin: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 40% 60% 65% 35% / 40% 45% 55% 60%;
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  font-weight: bold;
+}
+
+.intro__contact:hover {
+  background-color: transparent;
+  color: var(--color-white);
+  outline: 2px solid var(--color-accent);
+}
+
+@keyframes circle {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
