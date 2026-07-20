@@ -23,6 +23,10 @@
 
   /* Size */
   --size-max-width: 1200px;
+
+  /* Divider */
+  --divider-single-wave: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" > <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" ></path> </svg>');
+  --divider-arrow: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" > <path d="M649.97 0L550.03 0 599.91 54.12 649.97 0z"></path> </svg>');
 }
 
 * {
@@ -135,9 +139,25 @@ a {
 
 /* Intro */
 #intro {
+  position: relative;
   padding: 5rem 1rem;
   padding-top: 7rem;
   background-color: var(--color-black);
+}
+
+#intro::after {
+  overflow: hidden;
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: calc(108% + 1.3px);
+  height: 70px;
+  background-color: var(--color-white);
+  line-height: 0;
+  transform: rotate(180deg);
+  mask: var(--divider-single-wave);
+  --webkit-mask: var(--divider-single-wave);
 }
 
 .intro__square {
@@ -435,8 +455,23 @@ a {
 
 /* Contact */
 #contact {
+  position: relative;
   background-color: var(--color-primary);
   color: var(--color-text);
+}
+
+#contact::after {
+  overflow: hidden;
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(100% + 1.3px);
+  height: 70px;
+  background-color: var(--color-white);
+  line-height: 0;
+  mask: var(--divider-arrow);
+  -webkit-mask: var(--divider-arrow);
 }
 
 .contact__links {
