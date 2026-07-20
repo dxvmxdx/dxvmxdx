@@ -22,3 +22,13 @@ document.addEventListener('scroll', () => {
     arrowUp.classList.remove('show');
   }
 });
+
+// navbar 토글버튼 클릭
+const navbarMenu = document.querySelector('.header__menu');
+const navbarToggle = document.querySelector('.header__toggle');
+navbarToggle.addEventListener('click', (e) => {
+  navbarMenu.classList.toggle('open');
+});
+navbarMenu.addEventListener('click', (e) => {
+  navbarMenu.classList.remove('open');
+});

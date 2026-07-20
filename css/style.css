@@ -52,6 +52,10 @@ a {
   color: var(--color-text);
 }
 
+p {
+  word-break: keep-all;
+}
+
 .section {
   padding: 4rem;
   text-align: center;
@@ -109,6 +113,15 @@ a {
 
 .header__title {
   font-size: 1.8rem;
+}
+
+.header__toggle {
+  display: none;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.8rem;
+  color: var(--color-white);
 }
 
 .header__menu {
@@ -514,4 +527,93 @@ a {
 
 .arrow-up.show {
   opacity: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding: 4rem 2rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header__toggle {
+    display: block;
+  }
+
+  .header__menu {
+    display: none;
+    flex-direction: column;
+    margin: 1rem 4rem;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .header__menu.open {
+    display: flex;
+    background-color: var(--color-primary);
+  }
+
+  .header__nav {
+    width: 100%;
+  }
+
+  #intro {
+    padding-bottom: 3rem;
+  }
+
+  .intro__title {
+    font-size: 2.5rem;
+  }
+
+  .intro__contact {
+    margin: 0.5rem;
+  }
+
+  .majors {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .major {
+    width: 100%;
+  }
+
+  .job {
+    justify-content: center;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .categories {
+    flex-direction: column;
+  }
+
+  .category {
+    width: 100%;
+  }
+
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .arrow-up {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    font-size: 2rem;
+  }
 }
