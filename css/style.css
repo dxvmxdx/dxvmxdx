@@ -263,3 +263,66 @@ a {
 
 .job__description {
 }
+
+/* Skill */
+#skills {
+  position: relative;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+}
+
+.skills {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 6fr 4fr;
+  margin: 2rem 3rem;
+  border-radius: 8px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 14px 28px,
+    rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.skills__title {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  color: var(--color-accent);
+}
+
+.skills__coding {
+  grid-row: span 2;
+  padding: 1rem;
+  background-color: #0d1200;
+}
+
+.skills__tools {
+  padding: 1rem;
+}
+
+.skills__etc {
+  padding: 1rem;
+  background-color: #120f00;
+  filter: brightness(150%);
+}
+
+.bar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem;
+}
+
+.bar__metadata {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bar__bg {
+  width: 100%;
+  height: 3px;
+  border-color: var(--color-primary);
+}
+
+.bar__value {
+  height: 3px;
+  background-color: var(--color-accent);
+}
