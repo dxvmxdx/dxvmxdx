@@ -2,6 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+KR:wght@100..900&display=swap');
 /* XEIcon */
 @import url('https://cdn.jsdelivr.net/npm/@xpressengine/xeicon@2.3.3/xeicon.min.css');
+/* FontAwesome */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css');
 /* RESET CSS */
 @import url('./reset.css');
 
@@ -18,12 +20,16 @@
   --color-black: #131200;
   --color-blue: #41ead4;
   --color-orange: #f17300;
+
+  /* Size */
+  --size-max-width: 1200px;
 }
 
 * {
   box-sizing: border-box;
 }
 
+/* Common */
 body {
   font-family: 'Noto Sans KR', 'Inter', sans-serif;
   font-size: 14px;
@@ -40,6 +46,44 @@ button {
 a {
   text-decoration: none;
   color: var(--color-text);
+}
+
+.section {
+  padding: 4rem;
+  text-align: center;
+}
+
+.max-container {
+  max-width: var(--size-max-width);
+  margin: auto;
+}
+
+.title {
+  margin: 1rem 0;
+  font-size: 2.5rem;
+}
+
+.sub-title {
+  position: relative;
+  margin: 0.7rem 0;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.sub-title::before {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: -4px;
+  left: 2px;
+  width: 3rem;
+  height: 0.2rem;
+  background-color: var(--color-accent);
+}
+
+.description {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
 }
 
 /* Header */
@@ -160,4 +204,62 @@ a {
   100% {
     transform: rotate(360deg);
   }
+}
+
+/* About */
+.majors {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 2.5rem 0;
+}
+
+.major {
+  flex: 1 1;
+  padding: 2rem 1rem;
+  border-radius: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  cursor: default;
+}
+
+.major__icon {
+  margin: 1rem 0;
+  font-size: 4rem;
+  color: var(--color-accent);
+  transition: all 300ms ease;
+}
+
+.major__title {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.major:hover .major__icon {
+  transform: rotate(-15deg) scale(1.2);
+}
+
+.jobs {
+  text-align: start;
+}
+
+.job {
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  color: var(--color-primary);
+}
+
+.job__name {
+  font-size: 1.2rem;
+}
+
+.job__period {
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.job__description {
 }
