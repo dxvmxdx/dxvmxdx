@@ -139,7 +139,51 @@
           </div>
         </div>
       </section>
-      <section id="work"></section>
+
+      <section id="work" class="section">
+        <div class="max-container">
+          <p class="description">Projects</p>
+
+          <ul class="categories">
+            <li>
+              <button data-category="all" class="category category--selected">
+                All <span class="category__count">1</span>
+              </button>
+            </li>
+            <li>
+              <button data-category="react" class="category">
+                React <span class="category__count">1</span>
+              </button>
+            </li>
+            <li>
+              <button data-category="javascript" class="category">
+                JavaScript <span class="category__count">0</span>
+              </button>
+            </li>
+          </ul>
+
+          <ul class="projects">
+            <li class="project" data-type="react">
+              <a
+                href="https://github.com/dxvmxdx/portfolio-react-todolist"
+                target="_blank"
+              >
+                <img
+                  class="project__img"
+                  src="./images/todolist.png"
+                  alt="todolist"
+                />
+                <div class="project__metadata">
+                  <h3 class="project__title">to do list</h3>
+                  <p class="project__description">
+                    리액트로 간단한 투두리스트 구현
+                  </p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer id="contact"></footer>
