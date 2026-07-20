@@ -494,3 +494,24 @@ a {
 .contact__link:hover {
   color: var(--color-accent);
 }
+
+/* Arrow up */
+.arrow-up {
+  z-index: 1;
+  position: fixed;
+  bottom: 3rem;
+  right: 3rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 100%;
+  box-shadow: 5px 5px 0px 0px var(--color-accent);
+  background-color: var(--color-primary);
+  font-size: 3rem;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 300ms ease-in;
+}
+
+.arrow-up.show {
+  opacity: 1;
+}

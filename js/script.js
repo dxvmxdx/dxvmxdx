@@ -10,3 +10,15 @@ document.addEventListener('scroll', () => {
     header.classList.remove('header--dark');
   }
 });
+
+// 스크롤시 화살표 아이콘 on/off
+const arrowUp = document.querySelector('.arrow-up');
+const intro = document.querySelector('#intro');
+const introHeight = intro.offsetHeight;
+document.addEventListener('scroll', () => {
+  if (window.scrollY > introHeight / 2) {
+    arrowUp.classList.add('show');
+  } else {
+    arrowUp.classList.remove('show');
+  }
+});
